@@ -1,0 +1,3 @@
+28 screenshots, every 300 px from 0 to 8089 px (the last step is shorter: it is the bottom)
+Mentors on screen: 24 entries, 24 different names: Epictetus, Helen Keller, Benjamin Franklin, Mark Twain, Augustine of Hippo, Thomas a Kempis, William James, Frederick Douglass, Harriet Tubman, Cicero, Ulysses S. Grant, Theodore Roosevelt, Marcus Aurelius, Seneca, Henry David Thoreau, Lao Tzu, Charles Darwin, Michael Faraday, Booker T. Washington, Jane Addams, Ralph Waldo Emerson, Michel de Montaigne, John D. Rockefeller, Andrew Carnegie
+Flags: none from the automatic checks

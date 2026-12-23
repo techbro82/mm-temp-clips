@@ -1,0 +1,12 @@
+Mentor: Helen Keller
+Recorded: 2026-12-24 00:14 (this computer's clock)
+
+Time taken
+- message1: reply received 12.7 s after Send (real time); 24 frames, one per 0.5 s of the page's clock; 196 words; 2 finished screen(s)
+- message2: reply received 11.5 s after Send (real time); 20 frames, one per 0.5 s of the page's clock; 183 words; 2 finished screen(s)
+
+Flags
+- none from the automatic checks
+
+Blocked outside requests: ['https://apis.google.com/js/api.js']
+Page errors: ['Failed to load resource: net::ERR_FAILED']

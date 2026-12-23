@@ -1,0 +1,2 @@
+4 screenshots, every 300 px from 0 to 718 px (the last step is shorter: it is the bottom)
+Flags: none from the automatic checks

@@ -1,0 +1,16 @@
+Mentor: Seneca
+Recorded: 2026-12-23 23:45 (this computer's clock)
+
+Time taken
+- message1: reply received 24.1 s after Send (real time); 23 frames, one per 0.5 s of the page's clock; 191 words; 2 finished screen(s)
+- message2: reply received 13.5 s after Send (real time); 23 frames, one per 0.5 s of the page's clock; 187 words; 2 finished screen(s)
+
+Flags
+- none from the automatic checks
+
+Blocked outside requests: ['https://apis.google.com/js/api.js']
+Page errors: ['Failed to load resource: net::ERR_FAILED', 'Failed to load resource: net::ERR_FAILED']
+
+
+Added after viewing
+- Use this run. Seneca says he does not know "this feast of yours" (Christmas) or "these pictures you speak of". In character, kept as it is.

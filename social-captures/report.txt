@@ -1,0 +1,923 @@
+MENTORMIND SOCIAL CAPTURES: REPORT
+Recorded 23 and 24 December 2026, Lagos time. 793 screenshots.
+
+WHICH FOLDERS TO USE
+01-seneca, 02-epictetus, 03-benjamin-franklin, 04-marcus-aurelius, 05-helen-keller,
+06-booker-t-washington, 07-round-table, 08-mentor-list, 09-home.
+Folders with "run" in the name are earlier takes, kept as you asked.
+
+1. HOW THE APP WAS RUN
+- Code: a copy of origin/master at commit a6dbe1c, run on this computer outside the repo.
+- Sign-in: the Firebase sign-in emulator on this computer. Account: "Tolu", made through the app's own sign-up and
+  onboarding, with a made-up address.
+- Data: local files only. The Firestore emulator was not used; with no Firebase credential the app keeps its data in local files.
+- Model: claude-sonnet-5-5, with care mode and the recap card on, to resemble live. Three more reply settings were set from my
+  notes of what is on in production, not checked in Render: mentor prompt version 2, excluded passages, no repeated passages.
+  The Sources link was off.
+- Phone: Playwright, 390x844 at scale 3 (1170x2532), iPhone user agent and touch, in Chrome's engine, not Safari. The dark look is the app's default.
+
+How production was kept out of it
+- No Firebase credential or database was configured. The app's start-up log said "local files only" and "no Firebase here".
+- The browser could reach only the local app, the sign-in emulator, Firebase's public script files and Google Fonts. Everything else was
+  blocked. The only blocked request was a Google script, which causes the "ERR_FAILED" lines in the notes.
+- No code change, commit, push or Render, Paystack or Firebase setting change was made.
+- The live site was contacted once by me: a read of its public pricing address, to see whether payments are on. They are.
+
+The Anthropic key: PLEASE NOTE
+- Replies were made with the key in the .env file on this computer, which the house rules allow for local runs. I never viewed or
+  printed it. I cannot prove from here that it differs from the key in Render. These replies are billed to that key.
+
+2. THINGS TO KNOW BEFORE EDITING
+- Frames are one per 0.5 s of the page's own clock. The computer was too slow to take them in real time, so the page was paused
+  for each picture. The reveal is true to the app, but "is thinking" looks shorter than it was. Real times are in each notes.txt.
+- Mentor replies are exactly as received. Nothing was edited or retyped.
+- My onboarding answers for Tolu were "I want to end this year well and start the new one with a clearer head." and "Meaning or
+  direction". Mentors see these, so some replies refer to them.
+- 01 to 07 each started from the same fresh account, so the mentors do not know about the other chats.
+- 06: Tolu's lines after the opening were written by me. "Where we left off" and "Did you?" appeared at once on return, so no wait was
+  needed and no date was changed. I left "Did you?" unanswered because Saturday had not come. A card reading "2 days ago", for
+  example, would need a real wait.
+- 07: I set the local test account to a paid plan so it could open the Round Table. In the final run my local server also held each
+  finished reply back until 75 s after the one before, so every reveal could be photographed. The words were not touched. Many
+  frames are therefore still; notes.txt says where the reveals are.
+- 07: setup screens 02 to 05 show what a room costs in sessions. The house rules say social posts must never say the Round Table is
+  paid, so leave those out.
+
+3. FAILED OR RE-RUN
+- 01 Seneca, 3 takes. Run 1: complete, but frames unevenly spaced. Run 2: my script failed after message 1. Final: complete.
+- 05 Helen Keller: the page timed out once before any message was sent. Recorded normally afterwards; nothing to keep.
+- 07 Round Table, 4 takes. Runs 1 and 3: reveals cut short by the next reply. Run 2: frames saved too small. Final: complete.
+- All re-runs were for capture problems, not because a reply was weak. That is more than the one re-run you allowed for weak
+  replies, so every take is kept and labelled.
+
+4. LOOKED BROKEN, ODD OR UNFINISHED
+- After email sign-up, "Account created. Check your email for a verification link" is wiped at once, so a new person never sees it.
+  This is a real bug: the page shows the message and then switches tab, which clears it.
+- The fixed "Sign out" button covers reply text at the top right. The menu button covers headings on Home, the mentor list and
+  the Round Table setup.
+- Home says "last spoke 2026-12-23" while the recap card says "24 December". Probably UTC against Lagos time just after midnight.
+- "Did you?" reads awkwardly: "you said you would on Saturday, message everyone...".
+- The saved promise in 06 includes steps the mentor named that Tolu did not agree to in words.
+- The "Ready to close for today?" card has large empty gaps.
+- Round Table replies can show raw asterisks (*for*), seen in runs 1 and 3, not in the final.
+- Seneca opened all four Round Table runs with "I'm Seneca, or rather an AI voice...", unprompted.
+- Seneca and Epictetus say they do not know Christmas. Marcus Aurelius says he does not know what an airport is, then mentions one.
+
+5. WHAT WAS AND WAS NOT CHECKED
+- Checked: health pages answered 200 at the start; picture sizes; frame numbering; the solo replies on screen against the text received.
+- The Round Table text on screen was not compared by script. I viewed small versions of its frames.
+- Not every picture was viewed at full size. For 02 to 05 I viewed the stills, not each streaming frame. For 06 I viewed the ending,
+  not the pictures of messages 1 to 4.
+- Not tested: a real iPhone or Safari, and the live site. The app's unit tests were not run, as no code changed.
+- Pictures not at full size: {'07-round-table-run2-small-frames': 55}
+
+6. EVERY FOLDER AND FILE
+report.txt
+
+01-seneca  (53 screenshots)
+  01-empty-chat.png
+  02-message1-typed.png
+  03-message1-reply-frames/0001.png
+  03-message1-reply-frames/0002.png
+  03-message1-reply-frames/0003.png
+  03-message1-reply-frames/0004.png
+  03-message1-reply-frames/0005.png
+  03-message1-reply-frames/0006.png
+  03-message1-reply-frames/0007.png
+  03-message1-reply-frames/0008.png
+  03-message1-reply-frames/0009.png
+  03-message1-reply-frames/0010.png
+  03-message1-reply-frames/0011.png
+  03-message1-reply-frames/0012.png
+  03-message1-reply-frames/0013.png
+  03-message1-reply-frames/0014.png
+  03-message1-reply-frames/0015.png
+  03-message1-reply-frames/0016.png
+  03-message1-reply-frames/0017.png
+  03-message1-reply-frames/0018.png
+  03-message1-reply-frames/0019.png
+  03-message1-reply-frames/0020.png
+  03-message1-reply-frames/0021.png
+  03-message1-reply-frames/0022.png
+  03-message1-reply-frames/0023.png
+  04-message1-reply-finished-screen1.png
+  05-message1-reply-finished-screen2.png
+  06-message2-typed.png
+  07-message2-reply-frames/0001.png
+  07-message2-reply-frames/0002.png
+  07-message2-reply-frames/0003.png
+  07-message2-reply-frames/0004.png
+  07-message2-reply-frames/0005.png
+  07-message2-reply-frames/0006.png
+  07-message2-reply-frames/0007.png
+  07-message2-reply-frames/0008.png
+  07-message2-reply-frames/0009.png
+  07-message2-reply-frames/0010.png
+  07-message2-reply-frames/0011.png
+  07-message2-reply-frames/0012.png
+  07-message2-reply-frames/0013.png
+  07-message2-reply-frames/0014.png
+  07-message2-reply-frames/0015.png
+  07-message2-reply-frames/0016.png
+  07-message2-reply-frames/0017.png
+  07-message2-reply-frames/0018.png
+  07-message2-reply-frames/0019.png
+  07-message2-reply-frames/0020.png
+  07-message2-reply-frames/0021.png
+  07-message2-reply-frames/0022.png
+  07-message2-reply-frames/0023.png
+  08-message2-reply-finished-screen1.png
+  09-message2-reply-finished-screen2.png
+  notes.txt
+  transcript.txt
+
+01-seneca-run1-uneven-frames  (28 screenshots)
+  01-empty-chat.png
+  02-message1-typed.png
+  03-message1-reply-frames/0001.png
+  03-message1-reply-frames/0002.png
+  03-message1-reply-frames/0003.png
+  03-message1-reply-frames/0004.png
+  03-message1-reply-frames/0005.png
+  03-message1-reply-frames/0006.png
+  03-message1-reply-frames/0007.png
+  03-message1-reply-frames/0008.png
+  03-message1-reply-frames/0009.png
+  03-message1-reply-frames/0010.png
+  03-message1-reply-frames/0011.png
+  03-message1-reply-frames/0012.png
+  04-message1-reply-finished-screen1.png
+  05-message2-typed.png
+  06-message2-reply-frames/0001.png
+  06-message2-reply-frames/0002.png
+  06-message2-reply-frames/0003.png
+  06-message2-reply-frames/0004.png
+  06-message2-reply-frames/0005.png
+  06-message2-reply-frames/0006.png
+  06-message2-reply-frames/0007.png
+  06-message2-reply-frames/0008.png
+  06-message2-reply-frames/0009.png
+  06-message2-reply-frames/0010.png
+  06-message2-reply-frames/0011.png
+  07-message2-reply-finished-screen1.png
+  notes.txt
+  transcript.txt
+
+01-seneca-run2-incomplete  (29 screenshots)
+  01-empty-chat.png
+  02-message1-typed.png
+  03-message1-reply-frames/0001.png
+  03-message1-reply-frames/0002.png
+  03-message1-reply-frames/0003.png
+  03-message1-reply-frames/0004.png
+  03-message1-reply-frames/0005.png
+  03-message1-reply-frames/0006.png
+  03-message1-reply-frames/0007.png
+  03-message1-reply-frames/0008.png
+  03-message1-reply-frames/0009.png
+  03-message1-reply-frames/0010.png
+  03-message1-reply-frames/0011.png
+  03-message1-reply-frames/0012.png
+  03-message1-reply-frames/0013.png
+  03-message1-reply-frames/0014.png
+  03-message1-reply-frames/0015.png
+  03-message1-reply-frames/0016.png
+  03-message1-reply-frames/0017.png
+  03-message1-reply-frames/0018.png
+  03-message1-reply-frames/0019.png
+  03-message1-reply-frames/0020.png
+  03-message1-reply-frames/0021.png
+  03-message1-reply-frames/0022.png
+  03-message1-reply-frames/0023.png
+  03-message1-reply-frames/0024.png
+  04-message1-reply-finished-screen1.png
+  05-message1-reply-finished-screen2.png
+  06-message2-typed.png
+  notes.txt
+
+02-epictetus  (54 screenshots)
+  01-empty-chat.png
+  02-message1-typed.png
+  03-message1-reply-frames/0001.png
+  03-message1-reply-frames/0002.png
+  03-message1-reply-frames/0003.png
+  03-message1-reply-frames/0004.png
+  03-message1-reply-frames/0005.png
+  03-message1-reply-frames/0006.png
+  03-message1-reply-frames/0007.png
+  03-message1-reply-frames/0008.png
+  03-message1-reply-frames/0009.png
+  03-message1-reply-frames/0010.png
+  03-message1-reply-frames/0011.png
+  03-message1-reply-frames/0012.png
+  03-message1-reply-frames/0013.png
+  03-message1-reply-frames/0014.png
+  03-message1-reply-frames/0015.png
+  03-message1-reply-frames/0016.png
+  03-message1-reply-frames/0017.png
+  03-message1-reply-frames/0018.png
+  03-message1-reply-frames/0019.png
+  03-message1-reply-frames/0020.png
+  03-message1-reply-frames/0021.png
+  03-message1-reply-frames/0022.png
+  04-message1-reply-finished-screen1.png
+  05-message1-reply-finished-screen2.png
+  06-message2-typed.png
+  07-message2-reply-frames/0001.png
+  07-message2-reply-frames/0002.png
+  07-message2-reply-frames/0003.png
+  07-message2-reply-frames/0004.png
+  07-message2-reply-frames/0005.png
+  07-message2-reply-frames/0006.png
+  07-message2-reply-frames/0007.png
+  07-message2-reply-frames/0008.png
+  07-message2-reply-frames/0009.png
+  07-message2-reply-frames/0010.png
+  07-message2-reply-frames/0011.png
+  07-message2-reply-frames/0012.png
+  07-message2-reply-frames/0013.png
+  07-message2-reply-frames/0014.png
+  07-message2-reply-frames/0015.png
+  07-message2-reply-frames/0016.png
+  07-message2-reply-frames/0017.png
+  07-message2-reply-frames/0018.png
+  07-message2-reply-frames/0019.png
+  07-message2-reply-frames/0020.png
+  07-message2-reply-frames/0021.png
+  07-message2-reply-frames/0022.png
+  07-message2-reply-frames/0023.png
+  07-message2-reply-frames/0024.png
+  07-message2-reply-frames/0025.png
+  08-message2-reply-finished-screen1.png
+  09-message2-reply-finished-screen2.png
+  notes.txt
+  transcript.txt
+
+03-benjamin-franklin  (50 screenshots)
+  01-empty-chat.png
+  02-message1-typed.png
+  03-message1-reply-frames/0001.png
+  03-message1-reply-frames/0002.png
+  03-message1-reply-frames/0003.png
+  03-message1-reply-frames/0004.png
+  03-message1-reply-frames/0005.png
+  03-message1-reply-frames/0006.png
+  03-message1-reply-frames/0007.png
+  03-message1-reply-frames/0008.png
+  03-message1-reply-frames/0009.png
+  03-message1-reply-frames/0010.png
+  03-message1-reply-frames/0011.png
+  03-message1-reply-frames/0012.png
+  03-message1-reply-frames/0013.png
+  03-message1-reply-frames/0014.png
+  03-message1-reply-frames/0015.png
+  03-message1-reply-frames/0016.png
+  03-message1-reply-frames/0017.png
+  03-message1-reply-frames/0018.png
+  03-message1-reply-frames/0019.png
+  03-message1-reply-frames/0020.png
+  03-message1-reply-frames/0021.png
+  03-message1-reply-frames/0022.png
+  04-message1-reply-finished-screen1.png
+  05-message2-typed.png
+  06-message2-reply-frames/0001.png
+  06-message2-reply-frames/0002.png
+  06-message2-reply-frames/0003.png
+  06-message2-reply-frames/0004.png
+  06-message2-reply-frames/0005.png
+  06-message2-reply-frames/0006.png
+  06-message2-reply-frames/0007.png
+  06-message2-reply-frames/0008.png
+  06-message2-reply-frames/0009.png
+  06-message2-reply-frames/0010.png
+  06-message2-reply-frames/0011.png
+  06-message2-reply-frames/0012.png
+  06-message2-reply-frames/0013.png
+  06-message2-reply-frames/0014.png
+  06-message2-reply-frames/0015.png
+  06-message2-reply-frames/0016.png
+  06-message2-reply-frames/0017.png
+  06-message2-reply-frames/0018.png
+  06-message2-reply-frames/0019.png
+  06-message2-reply-frames/0020.png
+  06-message2-reply-frames/0021.png
+  06-message2-reply-frames/0022.png
+  06-message2-reply-frames/0023.png
+  07-message2-reply-finished-screen1.png
+  notes.txt
+  transcript.txt
+
+04-marcus-aurelius  (50 screenshots)
+  01-empty-chat.png
+  02-message1-typed.png
+  03-message1-reply-frames/0001.png
+  03-message1-reply-frames/0002.png
+  03-message1-reply-frames/0003.png
+  03-message1-reply-frames/0004.png
+  03-message1-reply-frames/0005.png
+  03-message1-reply-frames/0006.png
+  03-message1-reply-frames/0007.png
+  03-message1-reply-frames/0008.png
+  03-message1-reply-frames/0009.png
+  03-message1-reply-frames/0010.png
+  03-message1-reply-frames/0011.png
+  03-message1-reply-frames/0012.png
+  03-message1-reply-frames/0013.png
+  03-message1-reply-frames/0014.png
+  03-message1-reply-frames/0015.png
+  03-message1-reply-frames/0016.png
+  03-message1-reply-frames/0017.png
+  03-message1-reply-frames/0018.png
+  03-message1-reply-frames/0019.png
+  04-message1-reply-finished-screen1.png
+  05-message2-typed.png
+  06-message2-reply-frames/0001.png
+  06-message2-reply-frames/0002.png
+  06-message2-reply-frames/0003.png
+  06-message2-reply-frames/0004.png
+  06-message2-reply-frames/0005.png
+  06-message2-reply-frames/0006.png
+  06-message2-reply-frames/0007.png
+  06-message2-reply-frames/0008.png
+  06-message2-reply-frames/0009.png
+  06-message2-reply-frames/0010.png
+  06-message2-reply-frames/0011.png
+  06-message2-reply-frames/0012.png
+  06-message2-reply-frames/0013.png
+  06-message2-reply-frames/0014.png
+  06-message2-reply-frames/0015.png
+  06-message2-reply-frames/0016.png
+  06-message2-reply-frames/0017.png
+  06-message2-reply-frames/0018.png
+  06-message2-reply-frames/0019.png
+  06-message2-reply-frames/0020.png
+  06-message2-reply-frames/0021.png
+  06-message2-reply-frames/0022.png
+  06-message2-reply-frames/0023.png
+  06-message2-reply-frames/0024.png
+  06-message2-reply-frames/0025.png
+  07-message2-reply-finished-screen1.png
+  08-message2-reply-finished-screen2.png
+  notes.txt
+  transcript.txt
+
+05-helen-keller  (51 screenshots)
+  01-empty-chat.png
+  02-message1-typed.png
+  03-message1-reply-frames/0001.png
+  03-message1-reply-frames/0002.png
+  03-message1-reply-frames/0003.png
+  03-message1-reply-frames/0004.png
+  03-message1-reply-frames/0005.png
+  03-message1-reply-frames/0006.png
+  03-message1-reply-frames/0007.png
+  03-message1-reply-frames/0008.png
+  03-message1-reply-frames/0009.png
+  03-message1-reply-frames/0010.png
+  03-message1-reply-frames/0011.png
+  03-message1-reply-frames/0012.png
+  03-message1-reply-frames/0013.png
+  03-message1-reply-frames/0014.png
+  03-message1-reply-frames/0015.png
+  03-message1-reply-frames/0016.png
+  03-message1-reply-frames/0017.png
+  03-message1-reply-frames/0018.png
+  03-message1-reply-frames/0019.png
+  03-message1-reply-frames/0020.png
+  03-message1-reply-frames/0021.png
+  03-message1-reply-frames/0022.png
+  03-message1-reply-frames/0023.png
+  03-message1-reply-frames/0024.png
+  04-message1-reply-finished-screen1.png
+  05-message1-reply-finished-screen2.png
+  06-message2-typed.png
+  07-message2-reply-frames/0001.png
+  07-message2-reply-frames/0002.png
+  07-message2-reply-frames/0003.png
+  07-message2-reply-frames/0004.png
+  07-message2-reply-frames/0005.png
+  07-message2-reply-frames/0006.png
+  07-message2-reply-frames/0007.png
+  07-message2-reply-frames/0008.png
+  07-message2-reply-frames/0009.png
+  07-message2-reply-frames/0010.png
+  07-message2-reply-frames/0011.png
+  07-message2-reply-frames/0012.png
+  07-message2-reply-frames/0013.png
+  07-message2-reply-frames/0014.png
+  07-message2-reply-frames/0015.png
+  07-message2-reply-frames/0016.png
+  07-message2-reply-frames/0017.png
+  07-message2-reply-frames/0018.png
+  07-message2-reply-frames/0019.png
+  07-message2-reply-frames/0020.png
+  08-message2-reply-finished-screen1.png
+  09-message2-reply-finished-screen2.png
+  notes.txt
+  transcript.txt
+
+06-booker-t-washington  (106 screenshots)
+  01-empty-chat.png
+  02-message1-typed.png
+  03-message1-reply-frames/0001.png
+  03-message1-reply-frames/0002.png
+  03-message1-reply-frames/0003.png
+  03-message1-reply-frames/0004.png
+  03-message1-reply-frames/0005.png
+  03-message1-reply-frames/0006.png
+  03-message1-reply-frames/0007.png
+  03-message1-reply-frames/0008.png
+  03-message1-reply-frames/0009.png
+  03-message1-reply-frames/0010.png
+  03-message1-reply-frames/0011.png
+  03-message1-reply-frames/0012.png
+  03-message1-reply-frames/0013.png
+  03-message1-reply-frames/0014.png
+  03-message1-reply-frames/0015.png
+  03-message1-reply-frames/0016.png
+  03-message1-reply-frames/0017.png
+  03-message1-reply-frames/0018.png
+  03-message1-reply-frames/0019.png
+  03-message1-reply-frames/0020.png
+  03-message1-reply-frames/0021.png
+  03-message1-reply-frames/0022.png
+  04-message1-reply-finished-screen1.png
+  05-message1-reply-finished-screen2.png
+  06-message2-typed.png
+  07-message2-reply-frames/0001.png
+  07-message2-reply-frames/0002.png
+  07-message2-reply-frames/0003.png
+  07-message2-reply-frames/0004.png
+  07-message2-reply-frames/0005.png
+  07-message2-reply-frames/0006.png
+  07-message2-reply-frames/0007.png
+  07-message2-reply-frames/0008.png
+  07-message2-reply-frames/0009.png
+  07-message2-reply-frames/0010.png
+  07-message2-reply-frames/0011.png
+  07-message2-reply-frames/0012.png
+  07-message2-reply-frames/0013.png
+  07-message2-reply-frames/0014.png
+  07-message2-reply-frames/0015.png
+  07-message2-reply-frames/0016.png
+  07-message2-reply-frames/0017.png
+  07-message2-reply-frames/0018.png
+  07-message2-reply-frames/0019.png
+  07-message2-reply-frames/0020.png
+  07-message2-reply-frames/0021.png
+  07-message2-reply-frames/0022.png
+  07-message2-reply-frames/0023.png
+  08-message2-reply-finished-screen1.png
+  09-message2-reply-finished-screen2.png
+  10-message3-typed.png
+  11-message3-reply-frames/0001.png
+  11-message3-reply-frames/0002.png
+  11-message3-reply-frames/0003.png
+  11-message3-reply-frames/0004.png
+  11-message3-reply-frames/0005.png
+  11-message3-reply-frames/0006.png
+  11-message3-reply-frames/0007.png
+  11-message3-reply-frames/0008.png
+  11-message3-reply-frames/0009.png
+  11-message3-reply-frames/0010.png
+  11-message3-reply-frames/0011.png
+  11-message3-reply-frames/0012.png
+  11-message3-reply-frames/0013.png
+  11-message3-reply-frames/0014.png
+  11-message3-reply-frames/0015.png
+  11-message3-reply-frames/0016.png
+  11-message3-reply-frames/0017.png
+  11-message3-reply-frames/0018.png
+  11-message3-reply-frames/0019.png
+  11-message3-reply-frames/0020.png
+  12-message3-reply-finished-screen1.png
+  13-message3-reply-finished-screen2.png
+  14-message4-typed.png
+  15-message4-reply-frames/0001.png
+  15-message4-reply-frames/0002.png
+  15-message4-reply-frames/0003.png
+  15-message4-reply-frames/0004.png
+  15-message4-reply-frames/0005.png
+  15-message4-reply-frames/0006.png
+  15-message4-reply-frames/0007.png
+  15-message4-reply-frames/0008.png
+  15-message4-reply-frames/0009.png
+  15-message4-reply-frames/0010.png
+  15-message4-reply-frames/0011.png
+  15-message4-reply-frames/0012.png
+  15-message4-reply-frames/0013.png
+  15-message4-reply-frames/0014.png
+  15-message4-reply-frames/0015.png
+  15-message4-reply-frames/0016.png
+  15-message4-reply-frames/0017.png
+  15-message4-reply-frames/0018.png
+  15-message4-reply-frames/0019.png
+  15-message4-reply-frames/0020.png
+  15-message4-reply-frames/0021.png
+  15-message4-reply-frames/0022.png
+  16-message4-reply-finished-screen1.png
+  17-ready-to-close.png
+  18-reflecting.png
+  19-commitment-screen1.png
+  20-commitment-screen2.png
+  21-back-home.png
+  22-return-recap-and-did-you-screen1.png
+  23-return-recap-and-did-you-screen2.png
+  notes.txt
+  transcript.txt
+
+07-round-table  (185 screenshots)
+  01-round-table.png
+  02-setup-three-seated-screen1.png
+  03-setup-three-seated-screen2.png
+  04-setup-three-seated-screen3.png
+  05-setup-three-seated-screen4.png
+  06-empty-room.png
+  07-question-typed.png
+  08-replies-frames/0001.png
+  08-replies-frames/0002.png
+  08-replies-frames/0003.png
+  08-replies-frames/0004.png
+  08-replies-frames/0005.png
+  08-replies-frames/0006.png
+  08-replies-frames/0007.png
+  08-replies-frames/0008.png
+  08-replies-frames/0009.png
+  08-replies-frames/0010.png
+  08-replies-frames/0011.png
+  08-replies-frames/0012.png
+  08-replies-frames/0013.png
+  08-replies-frames/0014.png
+  08-replies-frames/0015.png
+  08-replies-frames/0016.png
+  08-replies-frames/0017.png
+  08-replies-frames/0018.png
+  08-replies-frames/0019.png
+  08-replies-frames/0020.png
+  08-replies-frames/0021.png
+  08-replies-frames/0022.png
+  08-replies-frames/0023.png
+  08-replies-frames/0024.png
+  08-replies-frames/0025.png
+  08-replies-frames/0026.png
+  08-replies-frames/0027.png
+  08-replies-frames/0028.png
+  08-replies-frames/0029.png
+  08-replies-frames/0030.png
+  08-replies-frames/0031.png
+  08-replies-frames/0032.png
+  08-replies-frames/0033.png
+  08-replies-frames/0034.png
+  08-replies-frames/0035.png
+  08-replies-frames/0036.png
+  08-replies-frames/0037.png
+  08-replies-frames/0038.png
+  08-replies-frames/0039.png
+  08-replies-frames/0040.png
+  08-replies-frames/0041.png
+  08-replies-frames/0042.png
+  08-replies-frames/0043.png
+  08-replies-frames/0044.png
+  08-replies-frames/0045.png
+  08-replies-frames/0046.png
+  08-replies-frames/0047.png
+  08-replies-frames/0048.png
+  08-replies-frames/0049.png
+  08-replies-frames/0050.png
+  08-replies-frames/0051.png
+  08-replies-frames/0052.png
+  08-replies-frames/0053.png
+  08-replies-frames/0054.png
+  08-replies-frames/0055.png
+  08-replies-frames/0056.png
+  08-replies-frames/0057.png
+  08-replies-frames/0058.png
+  08-replies-frames/0059.png
+  08-replies-frames/0060.png
+  08-replies-frames/0061.png
+  08-replies-frames/0062.png
+  08-replies-frames/0063.png
+  08-replies-frames/0064.png
+  08-replies-frames/0065.png
+  08-replies-frames/0066.png
+  08-replies-frames/0067.png
+  08-replies-frames/0068.png
+  08-replies-frames/0069.png
+  08-replies-frames/0070.png
+  08-replies-frames/0071.png
+  08-replies-frames/0072.png
+  08-replies-frames/0073.png
+  08-replies-frames/0074.png
+  08-replies-frames/0075.png
+  08-replies-frames/0076.png
+  08-replies-frames/0077.png
+  08-replies-frames/0078.png
+  08-replies-frames/0079.png
+  08-replies-frames/0080.png
+  08-replies-frames/0081.png
+  08-replies-frames/0082.png
+  08-replies-frames/0083.png
+  08-replies-frames/0084.png
+  08-replies-frames/0085.png
+  08-replies-frames/0086.png
+  08-replies-frames/0087.png
+  08-replies-frames/0088.png
+  08-replies-frames/0089.png
+  08-replies-frames/0090.png
+  08-replies-frames/0091.png
+  08-replies-frames/0092.png
+  08-replies-frames/0093.png
+  08-replies-frames/0094.png
+  08-replies-frames/0095.png
+  08-replies-frames/0096.png
+  08-replies-frames/0097.png
+  08-replies-frames/0098.png
+  08-replies-frames/0099.png
+  08-replies-frames/0100.png
+  08-replies-frames/0101.png
+  08-replies-frames/0102.png
+  08-replies-frames/0103.png
+  08-replies-frames/0104.png
+  08-replies-frames/0105.png
+  08-replies-frames/0106.png
+  08-replies-frames/0107.png
+  08-replies-frames/0108.png
+  08-replies-frames/0109.png
+  08-replies-frames/0110.png
+  08-replies-frames/0111.png
+  08-replies-frames/0112.png
+  08-replies-frames/0113.png
+  08-replies-frames/0114.png
+  08-replies-frames/0115.png
+  08-replies-frames/0116.png
+  08-replies-frames/0117.png
+  08-replies-frames/0118.png
+  08-replies-frames/0119.png
+  08-replies-frames/0120.png
+  08-replies-frames/0121.png
+  08-replies-frames/0122.png
+  08-replies-frames/0123.png
+  08-replies-frames/0124.png
+  08-replies-frames/0125.png
+  08-replies-frames/0126.png
+  08-replies-frames/0127.png
+  08-replies-frames/0128.png
+  08-replies-frames/0129.png
+  08-replies-frames/0130.png
+  08-replies-frames/0131.png
+  08-replies-frames/0132.png
+  08-replies-frames/0133.png
+  08-replies-frames/0134.png
+  08-replies-frames/0135.png
+  08-replies-frames/0136.png
+  08-replies-frames/0137.png
+  08-replies-frames/0138.png
+  08-replies-frames/0139.png
+  08-replies-frames/0140.png
+  08-replies-frames/0141.png
+  08-replies-frames/0142.png
+  08-replies-frames/0143.png
+  08-replies-frames/0144.png
+  08-replies-frames/0145.png
+  08-replies-frames/0146.png
+  08-replies-frames/0147.png
+  08-replies-frames/0148.png
+  08-replies-frames/0149.png
+  08-replies-frames/0150.png
+  08-replies-frames/0151.png
+  08-replies-frames/0152.png
+  08-replies-frames/0153.png
+  08-replies-frames/0154.png
+  08-replies-frames/0155.png
+  08-replies-frames/0156.png
+  08-replies-frames/0157.png
+  08-replies-frames/0158.png
+  08-replies-frames/0159.png
+  08-replies-frames/0160.png
+  08-replies-frames/0161.png
+  08-replies-frames/0162.png
+  08-replies-frames/0163.png
+  08-replies-frames/0164.png
+  08-replies-frames/0165.png
+  08-replies-frames/0166.png
+  08-replies-frames/0167.png
+  08-replies-frames/0168.png
+  08-replies-frames/0169.png
+  08-replies-frames/0170.png
+  08-replies-frames/0171.png
+  08-replies-frames/0172.png
+  08-replies-frames/0173.png
+  08-replies-frames/0174.png
+  09-reply1-seneca-finished-screen1.png
+  10-reply2-franklin-finished-screen1.png
+  11-reply3-keller-finished-screen1.png
+  12-reply4-franklin-closing-finished-screen1.png
+  notes.txt
+  transcript.txt
+
+07-round-table-run1-cut-reveals  (43 screenshots)
+  01-round-table.png
+  02-setup-three-seated-screen1.png
+  03-setup-three-seated-screen2.png
+  04-setup-three-seated-screen3.png
+  05-setup-three-seated-screen4.png
+  06-empty-room.png
+  07-question-typed.png
+  08-replies-frames/0001.png
+  08-replies-frames/0002.png
+  08-replies-frames/0003.png
+  08-replies-frames/0004.png
+  08-replies-frames/0005.png
+  08-replies-frames/0006.png
+  08-replies-frames/0007.png
+  08-replies-frames/0008.png
+  08-replies-frames/0009.png
+  08-replies-frames/0010.png
+  08-replies-frames/0011.png
+  08-replies-frames/0012.png
+  08-replies-frames/0013.png
+  08-replies-frames/0014.png
+  08-replies-frames/0015.png
+  08-replies-frames/0016.png
+  08-replies-frames/0017.png
+  08-replies-frames/0018.png
+  08-replies-frames/0019.png
+  08-replies-frames/0020.png
+  08-replies-frames/0021.png
+  08-replies-frames/0022.png
+  08-replies-frames/0023.png
+  08-replies-frames/0024.png
+  08-replies-frames/0025.png
+  08-replies-frames/0026.png
+  08-replies-frames/0027.png
+  08-replies-frames/0028.png
+  08-replies-frames/0029.png
+  08-replies-frames/0030.png
+  08-replies-frames/0031.png
+  08-replies-frames/0032.png
+  09-reply1-seneca-finished-screen1.png
+  10-reply2-franklin-finished-screen1.png
+  11-reply3-keller-finished-screen1.png
+  12-reply4-franklin-closing-finished-screen1.png
+  notes.txt
+  transcript.txt
+
+07-round-table-run2-small-frames  (66 screenshots)
+  01-round-table.png
+  02-setup-three-seated-screen1.png
+  03-setup-three-seated-screen2.png
+  04-setup-three-seated-screen3.png
+  05-setup-three-seated-screen4.png
+  06-empty-room.png
+  07-question-typed.png
+  08-replies-frames/0001.png
+  08-replies-frames/0002.png
+  08-replies-frames/0003.png
+  08-replies-frames/0004.png
+  08-replies-frames/0005.png
+  08-replies-frames/0006.png
+  08-replies-frames/0007.png
+  08-replies-frames/0008.png
+  08-replies-frames/0009.png
+  08-replies-frames/0010.png
+  08-replies-frames/0011.png
+  08-replies-frames/0012.png
+  08-replies-frames/0013.png
+  08-replies-frames/0014.png
+  08-replies-frames/0015.png
+  08-replies-frames/0016.png
+  08-replies-frames/0017.png
+  08-replies-frames/0018.png
+  08-replies-frames/0019.png
+  08-replies-frames/0020.png
+  08-replies-frames/0021.png
+  08-replies-frames/0022.png
+  08-replies-frames/0023.png
+  08-replies-frames/0024.png
+  08-replies-frames/0025.png
+  08-replies-frames/0026.png
+  08-replies-frames/0027.png
+  08-replies-frames/0028.png
+  08-replies-frames/0029.png
+  08-replies-frames/0030.png
+  08-replies-frames/0031.png
+  08-replies-frames/0032.png
+  08-replies-frames/0033.png
+  08-replies-frames/0034.png
+  08-replies-frames/0035.png
+  08-replies-frames/0036.png
+  08-replies-frames/0037.png
+  08-replies-frames/0038.png
+  08-replies-frames/0039.png
+  08-replies-frames/0040.png
+  08-replies-frames/0041.png
+  08-replies-frames/0042.png
+  08-replies-frames/0043.png
+  08-replies-frames/0044.png
+  08-replies-frames/0045.png
+  08-replies-frames/0046.png
+  08-replies-frames/0047.png
+  08-replies-frames/0048.png
+  08-replies-frames/0049.png
+  08-replies-frames/0050.png
+  08-replies-frames/0051.png
+  08-replies-frames/0052.png
+  08-replies-frames/0053.png
+  08-replies-frames/0054.png
+  08-replies-frames/0055.png
+  09-reply1-seneca-finished-screen1.png
+  10-reply2-franklin-finished-screen1.png
+  11-reply3-keller-finished-screen1.png
+  12-reply4-franklin-closing-finished-screen1.png
+  notes.txt
+  transcript.txt
+
+07-round-table-run3-cut-reveals  (46 screenshots)
+  01-round-table.png
+  02-setup-three-seated-screen1.png
+  03-setup-three-seated-screen2.png
+  04-setup-three-seated-screen3.png
+  05-setup-three-seated-screen4.png
+  06-empty-room.png
+  07-question-typed.png
+  08-replies-frames/0001.png
+  08-replies-frames/0002.png
+  08-replies-frames/0003.png
+  08-replies-frames/0004.png
+  08-replies-frames/0005.png
+  08-replies-frames/0006.png
+  08-replies-frames/0007.png
+  08-replies-frames/0008.png
+  08-replies-frames/0009.png
+  08-replies-frames/0010.png
+  08-replies-frames/0011.png
+  08-replies-frames/0012.png
+  08-replies-frames/0013.png
+  08-replies-frames/0014.png
+  08-replies-frames/0015.png
+  08-replies-frames/0016.png
+  08-replies-frames/0017.png
+  08-replies-frames/0018.png
+  08-replies-frames/0019.png
+  08-replies-frames/0020.png
+  08-replies-frames/0021.png
+  08-replies-frames/0022.png
+  08-replies-frames/0023.png
+  08-replies-frames/0024.png
+  08-replies-frames/0025.png
+  08-replies-frames/0026.png
+  08-replies-frames/0027.png
+  08-replies-frames/0028.png
+  08-replies-frames/0029.png
+  08-replies-frames/0030.png
+  08-replies-frames/0031.png
+  08-replies-frames/0032.png
+  08-replies-frames/0033.png
+  08-replies-frames/0034.png
+  08-replies-frames/0035.png
+  09-reply1-seneca-finished-screen1.png
+  10-reply2-franklin-finished-screen1.png
+  11-reply3-keller-finished-screen1.png
+  12-reply4-franklin-closing-finished-screen1.png
+  notes.txt
+  transcript.txt
+
+08-mentor-list  (28 screenshots)
+  0001.png
+  0002.png
+  0003.png
+  0004.png
+  0005.png
+  0006.png
+  0007.png
+  0008.png
+  0009.png
+  0010.png
+  0011.png
+  0012.png
+  0013.png
+  0014.png
+  0015.png
+  0016.png
+  0017.png
+  0018.png
+  0019.png
+  0020.png
+  0021.png
+  0022.png
+  0023.png
+  0024.png
+  0025.png
+  0026.png
+  0027.png
+  0028.png
+  notes.txt
+  screen-text.txt
+
+09-home  (4 screenshots)
+  0001.png
+  0002.png
+  0003.png
+  0004.png
+  notes.txt
+  screen-text.txt

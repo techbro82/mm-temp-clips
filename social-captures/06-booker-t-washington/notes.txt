@@ -1,0 +1,18 @@
+Mentor: Booker T. Washington
+Recorded: 2026-12-24 00:10 (this computer's clock)
+
+Time taken
+- message1: reply received 16.9 s after Send (real time); 22 frames, one per 0.5 s of the page's clock; 194 words; 2 finished screen(s)
+- message2: reply received 11.8 s after Send (real time); 23 frames, one per 0.5 s of the page's clock; 182 words; 2 finished screen(s)
+- message3: reply received 11.6 s after Send (real time); 20 frames, one per 0.5 s of the page's clock; 181 words; 2 finished screen(s)
+- message4: reply received 10.7 s after Send (real time); 22 frames, one per 0.5 s of the page's clock; 172 words; 1 finished screen(s)
+
+Flags
+- The recap card and Did you? appeared at once on return, so no time had to pass. No date was changed: the card says 24 December, today.
+- Did you? was left unanswered: Saturday had not come, and answering would have been untrue. The new chat itself opens only after an answer.
+- The home list says last spoke 2026-12-23 while the recap card says 24 December (the list uses UTC, the card local time; recorded just after midnight Lagos).
+- The question reads awkwardly because of the promise it quotes: you would on Saturday, message everyone...
+- The saved promise also holds two steps the mentor named and Tolu did not repeat: photograph a tray, work out its cost.
+
+Blocked outside requests: ['https://apis.google.com/js/api.js']
+Page errors: ['Failed to load resource: net::ERR_FAILED', 'Failed to load resource: net::ERR_FAILED']

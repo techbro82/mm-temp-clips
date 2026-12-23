@@ -1,0 +1,12 @@
+Mentor: Benjamin Franklin
+Recorded: 2026-12-23 23:52 (this computer's clock)
+
+Time taken
+- message1: reply received 9.6 s after Send (real time); 22 frames, one per 0.5 s of the page's clock; 156 words; 1 finished screen(s)
+- message2: reply received 13.1 s after Send (real time); 23 frames, one per 0.5 s of the page's clock; 180 words; 1 finished screen(s)
+
+Flags
+- none from the automatic checks
+
+Blocked outside requests: ['https://apis.google.com/js/api.js']
+Page errors: ['Failed to load resource: net::ERR_FAILED', 'Failed to load resource: net::ERR_FAILED']

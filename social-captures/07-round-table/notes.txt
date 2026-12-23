@@ -1,0 +1,23 @@
+Mentor: Round Table: Benjamin Franklin, Seneca, Helen Keller
+Recorded: 2026-12-24 00:35 (this computer's clock)
+
+Time taken
+- all replies received 309.7 s after Ask (real time); 174 frames, one per 0.5 s of the page's clock
+- reply 1, Seneca: 113 words, 1 finished screen(s)
+- reply 2, Benjamin Franklin: 125 words, 1 finished screen(s)
+- reply 3, Helen Keller: 114 words, 1 finished screen(s)
+- reply 4, Benjamin Franklin (closing the room): 120 words, 1 finished screen(s)
+
+Flags
+- none from the automatic checks
+
+Blocked outside requests: ['https://apis.google.com/js/api.js']
+Page errors: ['Failed to load resource: net::ERR_FAILED']
+
+
+Added after viewing
+- Run 4. Use this one.
+- Seneca opens with "I'm Seneca, or rather an AI voice shaped by ... writings" though nobody asked. It happened in all four runs.
+- The "309.7 s" above is NOT the app's speed. My local test server held each finished reply back until 75 s after the one before, so this slow computer could photograph each reveal in full. The words were not touched. Without the hold, all four replies arrived in 33.7 s (runs 1 and 2).
+- Because of the hold, many frames are still pictures of a finished reply. The reveals are at about frames 10-17 (Seneca), 57-66 (Franklin), 87-94 (Keller) and 118-126 (Franklin closing). Cut the frames between.
+- Setup screens 02 to 05 show what a room costs in sessions. House rule: do not use those in social posts.
